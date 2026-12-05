@@ -44,6 +44,11 @@
               <button type="submit">OK</button>
             </form>
           </li>
+          <li class="tema-list-item">
+            <button class="tema-toggle" type="button" aria-label="Tema atual: claro" aria-pressed="false">
+              ☀️ Tema claro
+            </button>
+          </li>
           <li class="login">
             <img src="medias/login.png" alt="" />
             <a href="login.html" class="linklogin"><strong>Entre</strong></a>
@@ -111,6 +116,21 @@
             name="pwd"
             id="pwd"
             placeholder="Digite a sua senha"
+            minlength="8"
+            autocomplete="new-password"
+            required
+          />
+          <br />
+
+          <label for="confirmar-senha">Confirme a senha</label>
+          <br />
+          <input
+            type="password"
+            id="confirmar-senha"
+            name="confirmar-senha"
+            placeholder="Digite a senha novamente"
+            minlength="8"
+            data-confirma-senha
             autocomplete="new-password"
             required
           />
@@ -172,5 +192,6 @@
         </p>
       </div>
     </footer>
+    <script src="js/script.js" defer></script>
   </body>
 </html>

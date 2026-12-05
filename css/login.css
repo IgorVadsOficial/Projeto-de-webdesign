@@ -109,7 +109,7 @@
     transform 0.2s ease;
 }
 
-.pagina-login button:hover {
+.pagina-login .enviar:hover {
   color: var(--cor-semantica2);
   transform: translateY(-2px);
 }

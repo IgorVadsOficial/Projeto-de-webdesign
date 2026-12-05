@@ -6,6 +6,10 @@
   --cor-semantica1: #131313; /* Preto suave (18,5:1 com branco) */
   --cor-semantica2: #fefefe; /* Branco suave */
   --cor-semantica3: #4a4a4a; /* Cinza escuro (8,8:1 com branco) */
+  --cor-semantica1-padrao: var(--cor-semantica1);
+  --cor-semantica2-padrao: var(--cor-semantica2);
+  --cor-erro: #a00000;
+  --cor-sucesso: #145c2e;
   
   --font-principal: "Nunito", sans-serif;
   --titulo: 32px;
@@ -17,6 +21,8 @@
 body {
   margin: 0px;
   font-family: var(--font-principal);
+  background-color: var(--cor-semantica2);
+  color: var(--cor-semantica1);
 }
 
 .cabecalho section {
@@ -606,6 +612,14 @@ body {
   font-size: var(--titulo);
 }
 
+.catalogo-cabecalho {
+  text-align: center;
+}
+
+.catalogo-cabecalho h1 {
+  color: var(--cor-principal);
+}
+
 .introducao,
 .produto-descricao {
   font-size: var(--corpo);
@@ -710,3 +724,149 @@ body {
     border: none;
     border-top: 1px solid var(--cor-semantica2);
   }
+
+.menu-dropdown-toggle {
+  display: block;
+  margin: 8px auto;
+  padding: 8px 18px;
+  border: 1px solid var(--cor-semantica1);
+  border-radius: 8px;
+  background-color: var(--cor-secundaria);
+  color: var(--cor-semantica1);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tema-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--cor-semantica1);
+  border-radius: 999px;
+  background-color: var(--cor-secundaria);
+  color: var(--cor-semantica1);
+  font: inherit;
+  font-size: var(--corpo);
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--cor-semantica1);
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+.tema-list-item {
+  flex: 0 0 auto;
+}
+
+.tema-toggle:hover {
+  filter: brightness(1.05);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 0 var(--cor-semantica1);
+  cursor: pointer;
+}
+
+.tema-toggle:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 var(--cor-semantica1);
+}
+
+.tema-toggle:focus-visible {
+  outline: 3px solid var(--cor-semantica2);
+  outline-offset: 4px;
+}
+
+.menu-dropdown-toggle:focus-visible,
+.generos a:focus-visible {
+  outline: 3px solid var(--cor-semantica1);
+  outline-offset: 3px;
+}
+
+body.tema-escuro {
+  --cor-semantica1: var(--cor-semantica2-padrao);
+  --cor-semantica2: var(--cor-semantica1-padrao);
+  background-color: var(--cor-semantica2);
+  color: var(--cor-semantica1);
+}
+
+.menu-dropdown-inicializado .generos {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transition: max-height 350ms ease, opacity 250ms ease, visibility 0s linear 350ms;
+}
+
+.menu-dropdown-inicializado.menu-aberto .generos {
+  max-height: 300px;
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.menu-dropdown-inicializado .generos ul {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  padding: 8px 16px;
+}
+
+.menu-dropdown-inicializado .generos li {
+  margin-left: 0;
+}
+
+.mensagem-campo,
+.mensagem-formulario {
+  display: block;
+  margin: 8px 0;
+  font-size: var(--corpo);
+}
+
+.mensagem-campo,
+.mensagem-erro {
+  color: var(--cor-erro);
+}
+
+.mensagem-sucesso {
+  color: var(--cor-sucesso);
+}
+
+.campo-invalido {
+  outline: 2px solid var(--cor-erro);
+  outline-offset: 2px;
+}
+
+.animacao-feedback {
+  animation: feedback-pulse 450ms ease;
+}
+
+@keyframes feedback-pulse {
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-dropdown-inicializado .generos,
+  .animacao-feedback {
+    animation: none;
+    transition: none;
+  }
+}
+
+body.tema-escuro .cep button[type="submit"],
+body.tema-escuro .carrinho,
+body.tema-escuro .carrinho a,
+body.tema-escuro .botao_comprar,
+body.tema-escuro .botao_comprar a,
+body.tema-escuro .continuar,
+body.tema-escuro .btn-continuar:not(.btn-continuar-vazio),
+body.tema-escuro .botao-comprar,
+body.tema-escuro .botao-confirmar:not(:hover),
+body.tema-escuro .pagina-login .resetar,
+body.tema-escuro .menu-dropdown-toggle,
+body.tema-escuro .tema-toggle {
+  color: var(--cor-semantica3);
+}

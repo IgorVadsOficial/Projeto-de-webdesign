@@ -1,16 +1,17 @@
 @import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
 
 :root {
-  --cor-principal: #4eb3de;
-  --cor-secundaria: #f2c45a;
-  --cor-semantica1: #131313;
-  --cor-semantica2: #fefefe;
-  --cor-semantica3: #3d3d3d;
+  --cor-principal: #0b6e99; /* Azul mais escuro (5,6:1 com branco) */
+  --cor-secundaria: #f2c45a; /* Mantido para uso com texto escuro (11,8:1 com #131313) */
+  --cor-semantica1: #131313; /* Preto suave (18,5:1 com branco) */
+  --cor-semantica2: #fefefe; /* Branco suave */
+  --cor-semantica3: #4a4a4a; /* Cinza escuro (8,8:1 com branco) */
+  
   --font-principal: "Nunito", sans-serif;
   --titulo: 32px;
   --subtitulo: 20px;
   --corpo: 14px;
-  --texto1: 18px
+  --texto1: 18px;
 }
 
 .pagamento {

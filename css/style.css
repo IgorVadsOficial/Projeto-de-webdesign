@@ -6,6 +6,7 @@
   --cor-semantica1: #131313; /* Preto suave (18,5:1 com branco) */
   --cor-semantica2: #fefefe; /* Branco suave */
   --cor-semantica3: #4a4a4a; /* Cinza escuro (8,8:1 com branco) */
+  --cor-semantica1-fixa: #131313;
   --cor-semantica1-padrao: var(--cor-semantica1);
   --cor-semantica2-padrao: var(--cor-semantica2);
   --cor-erro: #a00000;
@@ -818,6 +819,10 @@ body.tema-escuro h1 {
   color: var(--cor-semantica2-padrao);
 }
 
+body.tema-escuro .catalogo-cabecalho h1 {
+  color: var(--cor-secundaria);
+}
+
 .menu-dropdown-inicializado .generos {
   max-height: 0;
   overflow: hidden;
@@ -886,17 +891,32 @@ body.tema-escuro h1 {
 body.tema-escuro .cep button[type="submit"],
 body.tema-escuro .botao_comprar,
 body.tema-escuro .botao_comprar a,
+body.tema-escuro .carrinho,
+body.tema-escuro .carrinho a,
 body.tema-escuro .continuar,
 body.tema-escuro .btn-continuar:not(.btn-continuar-vazio),
 body.tema-escuro .botao-comprar,
+body.tema-escuro .botao-comprar a,
+body.tema-escuro .botao-comprar:hover,
+body.tema-escuro .botao-comprar a:hover,
+body.tema-escuro .botao_comprar a:hover,
+body.tema-escuro .carrinho a:hover,
 body.tema-escuro .botao-confirmar:not(:hover),
-body.tema-escuro .pagina-login .resetar {
-  color: var(--cor-semantica3);
+body.tema-escuro .pagina-login .resetar,
+body.tema-escuro .menu-dropdown-toggle,
+body.tema-escuro .tema-toggle {
+  color: var(--cor-semantica1-fixa);
+}
+
+body.tema-escuro input:user-invalid,
+body.tema-escuro select:user-invalid,
+body.tema-escuro textarea:user-invalid {
+  color: var(--cor-semantica1-fixa);
 }
 
 body.tema-escuro .cabecalho .carrinho,
 body.tema-escuro .cabecalho .carrinho a {
-  color: var(--cor-semantica1-padrao);
+  color: var(--cor-semantica1-fixa);
 }
 
 @media (min-width: 1401px) {

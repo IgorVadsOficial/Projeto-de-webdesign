@@ -99,7 +99,7 @@ body {
   }
 
   a:hover {
-    color: var(--cor-semantica1);
+    color: var(--cor-secundaria);
     text-decoration: underline;
   }
 
@@ -640,7 +640,7 @@ body {
 
 .vitrine {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 24px;
   margin-top: 24px;
 }

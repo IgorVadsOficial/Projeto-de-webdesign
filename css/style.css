@@ -83,43 +83,6 @@ body {
   font-weight: bold;
 }
 
-.barra-busca {
-  display: flex;
-  align-items: center;
-  width: 355px;
-  height: 52px;
-  background: var(--cor-semantica2);
-  border: 1px solid var(--cor-semantica1);
-  border-radius: 7px;
-  padding: 0 12px;
-
-  input {
-    flex: 1;
-    height: 100%;
-    border: none;
-    outline: none;
-    background: transparent;
-    font-family: var(--font-principal);
-    font-size: var(--texto1);
-    font-weight: bold;
-    color: var(--cor-semantica1);
-  }
-}
-
-.barra-busca button {
-  border: none;
-  background: transparent;
-  cursor: pointer;
-  font-size: var(--texto1);
-  padding: 5px;
-  outline: none;
-}
-
-.barra-busca input::placeholder {
-  color: var(--cor-semantica3);
-  opacity: 1;
-}
-
 .login {
   color: var(--cor-semantica2);
   a,

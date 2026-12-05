@@ -99,7 +99,7 @@ body {
   }
 
   a:hover {
-    color: var(--cor-semantica1);
+    color: var(--cor-secundaria);
     text-decoration: underline;
   }
 

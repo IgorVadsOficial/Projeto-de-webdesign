@@ -627,7 +627,7 @@ body {
 
 .vitrine {
   display: grid;
-  grid-template-columns: repeat(4, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 24px;
   margin-top: 24px;
 }
@@ -869,4 +869,388 @@ body.tema-escuro .pagina-login .resetar,
 body.tema-escuro .menu-dropdown-toggle,
 body.tema-escuro .tema-toggle {
   color: var(--cor-semantica3);
+}
+
+@media (max-width: 1400px) {
+  .navegacao {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 24px;
+    padding: 8px 16px;
+  }
+
+  .navegacao > li {
+    margin-top: 0;
+  }
+
+  .cep {
+    margin: 8px;
+  }
+
+  .cep input {
+    box-sizing: border-box;
+    max-width: 100%;
+    margin-left: 4px;
+  }
+
+  .generos ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+    padding: 0 16px 12px;
+  }
+
+  .generos li {
+    margin: 0;
+  }
+
+  .catalogo {
+    padding: 20px;
+  }
+
+  #produto {
+    padding: 24px;
+  }
+
+  #produto > ul:first-of-type {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 32px;
+    padding: 0;
+  }
+
+  #produto > ul:first-of-type > li {
+    min-width: 0;
+  }
+
+  #produto > ul:first-of-type img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+
+  #produto .nome_produto {
+    margin: 0 0 16px;
+  }
+
+  #produto h2 {
+    margin-right: 0;
+    margin-bottom: 24px;
+  }
+
+  .comprar {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    margin: 0;
+    padding: 0 24px;
+  }
+
+  .comprar .botao_comprar {
+    width: 100%;
+    max-width: 520px;
+    min-height: 64px;
+    height: auto;
+    margin: 0;
+    font-size: clamp(20px, 3vw, var(--titulo));
+  }
+
+  .descricao {
+    margin: 0 24px;
+  }
+
+  .titulo_descricao {
+    margin-left: 24px;
+  }
+
+  .ficha-tecnica {
+    overflow-x: auto;
+  }
+
+  .carrinho_de_compra {
+    margin: 16px;
+  }
+
+  .carrinho_de_compra > ul {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  .carrinho_de_compra > ul:first-child {
+    margin-bottom: 16px;
+  }
+
+  .carrinho_de_compra .cep_carrinho {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 16px;
+  }
+
+  .cep_carrinho form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .cep_carrinho input {
+    box-sizing: border-box;
+    flex: 1 1 180px;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .carrinho_de_compra .produto_carrinho {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 320px);
+    align-items: start;
+    gap: 16px;
+    padding: 0;
+  }
+
+  .carrinho_de_compra .produto_carrinho .produto_item {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho {
+    display: flex;
+    gap: 16px;
+    min-width: 0;
+    margin: 0;
+    margin-bottom: 0;
+    padding: 16px;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho .produto_imagem {
+    flex: 0 0 120px;
+    width: auto;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho .produto_imagem img {
+    max-width: 100%;
+    height: auto;
+    max-height: 120px;
+  }
+
+  .carrinho_de_compra .produto_info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho .produto_descricao {
+    width: auto;
+    max-width: 100%;
+    margin: 0 0 16px;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho .produto_quantidade {
+    margin: 0;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho .produto_rodape {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho .produto_precos {
+    text-align: right;
+  }
+
+  .carrinho_de_compra .resumo_pedido {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .resumo_card {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+  }
+
+  .carrinho_de_compra .btn-continuar {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 420px;
+    margin: 16px 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .navegacao {
+    gap: 12px 20px;
+    padding: 8px 12px;
+  }
+
+  .home img {
+    height: 56px;
+  }
+
+  .cep form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .cep label {
+    flex-basis: 100%;
+  }
+
+  .cep input {
+    flex: 1 1 120px;
+    min-width: 0;
+  }
+
+  .login img {
+    position: static;
+    width: 32px;
+    height: 32px;
+    margin: 0 4px 0 0;
+    vertical-align: middle;
+  }
+
+  .login {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .login br {
+    display: none;
+  }
+
+  .generos ul {
+    gap: 8px;
+    padding: 0 12px 12px;
+  }
+
+  .generos li {
+    padding: 8px 10px;
+  }
+
+  .rodape .rodape-links {
+    flex-wrap: wrap;
+    gap: 12px 24px;
+  }
+
+  #produto > ul:first-of-type {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  #produto > ul:first-of-type > li:first-child {
+    text-align: center;
+  }
+
+  #produto > ul:first-of-type img {
+    max-width: min(100%, 420px);
+  }
+
+  #produto .nome_produto {
+    font-size: clamp(24px, 6vw, var(--titulo));
+  }
+
+  #produto h2 {
+    margin-bottom: 20px;
+  }
+
+  .comprar {
+    padding: 0;
+  }
+
+  .comprar > li {
+    width: 100%;
+  }
+
+  .comprar .botao_comprar {
+    max-width: none;
+  }
+
+  .descricao,
+  .titulo_descricao {
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .carrinho_de_compra .produto_carrinho {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .catalogo {
+    padding: 16px;
+  }
+
+  .catalogo h1 {
+    font-size: 28px;
+  }
+
+  .vitrine {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .produto-card {
+    padding: 12px;
+  }
+
+  #produto {
+    padding: 20px 16px;
+  }
+
+  #produto h2 {
+    font-size: var(--texto1);
+  }
+
+  .ficha-tecnica {
+    margin: 16px 0;
+  }
+
+  .carrinho_de_compra {
+    margin: 12px;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho .produto_imagem {
+    flex-basis: auto;
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho .produto_imagem img {
+    max-width: min(100%, 180px);
+  }
+
+  .carrinho_de_compra .produto_no_carrinho .produto_rodape {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .carrinho_de_compra .produto_no_carrinho .produto_precos {
+    text-align: left;
+  }
+
+  .resumo_card {
+    padding: 16px;
+  }
+}
 }

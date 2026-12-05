@@ -186,3 +186,38 @@
   font-size: var(--corpo);
   color: var(--cor-semantica3);
 }
+
+@media (max-width: 760px) {
+  .pagina-login {
+    padding: 40px 16px;
+  }
+
+  .pagina-login fieldset {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 460px;
+    padding: 28px 20px;
+  }
+
+  .pagina-login input:not([type="checkbox"]),
+  .pagina-login select,
+  .pagina-login textarea {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .pagina-login {
+    padding: 28px 12px;
+  }
+
+  .pagina-login fieldset {
+    padding: 24px 16px;
+  }
+
+  .pagina-login .opcao {
+    margin: 4px;
+  }
+}

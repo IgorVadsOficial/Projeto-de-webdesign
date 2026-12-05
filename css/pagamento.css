@@ -206,3 +206,50 @@ thead th {
 tbody th {
   font-weight: 700;
 }
+
+@media (max-width: 1100px) {
+  .pagamento {
+    padding: 24px 16px 36px;
+  }
+
+  .compra-layout {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .compra-capa {
+    align-self: center;
+    width: min(100%, 320px);
+  }
+
+  .pagamento .produto-info {
+    min-width: 0;
+  }
+
+  .formulario {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .info-compra {
+    overflow-x: auto;
+  }
+
+  .info-compra table {
+    min-width: 560px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pagamento {
+    padding: 20px 12px 32px;
+  }
+
+  .pagamento h1 {
+    font-size: 28px;
+  }
+
+  .formulario {
+    padding: 20px 16px;
+  }
+}

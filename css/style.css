@@ -996,6 +996,25 @@ body.tema-escuro .cabecalho .carrinho a {
     margin-top: 0;
   }
 
+  .login {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .login img {
+    position: static;
+    width: 32px;
+    height: 32px;
+    margin: 0 4px 0 0;
+    vertical-align: middle;
+  }
+
+  .login br {
+    display: none;
+  }
+
   .cep {
     margin: 8px;
   }

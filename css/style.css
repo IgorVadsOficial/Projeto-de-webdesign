@@ -159,7 +159,7 @@ body {
 
   a,
   a:visited {
-    color: var(--cor-semantica2);
+    color: var(--cor-semantica1);
     text-decoration: none;
   }
 
@@ -256,6 +256,7 @@ body {
     margin-left: 650px;
     border-radius: 10px;
     font-size: var(--titulo);
+    border-radius: 10px;
     a,
     a:visited {
       color: var(--cor-semantica1);
@@ -700,6 +701,8 @@ body {
   background-color: var(--cor-secundaria);
   color: var(--cor-semantica1);
   text-decoration: none;
+  border-radius: 7px;
+  border: solid 1px black;
 }
 
 .botao-comprar:hover {

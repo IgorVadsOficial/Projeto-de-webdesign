@@ -730,7 +730,7 @@ hr {
   border-top: 1px solid var(--cor-semantica2);
 }
 
-.menu-dropdown-toggle {
+.menu_sanduiche {
   display: none;
   margin: 8px auto;
   padding: 8px 18px;
@@ -743,7 +743,7 @@ hr {
   cursor: pointer;
 }
 
-.menu-dropdown-toggle:focus-visible,
+.menu_sanduiche:focus-visible,
 .generos a:focus-visible {
   outline: 3px solid var(--cor-semantica1);
   outline-offset: 3px;
@@ -1100,7 +1100,7 @@ hr {
 }
 
 @media (max-width: 768px) {
-  .menu-dropdown-toggle {
+  .menu_sanduiche {
     display: block;
   }
 

@@ -1,4 +1,4 @@
-const botaoMenu = document.querySelector(".menu-dropdown-toggle");
+const botaoMenu = document.querySelector(".menu_sanduiche");
 const menu = document.querySelector(".generos");
 
 // Abre e fecha o menu pela troca de classe.

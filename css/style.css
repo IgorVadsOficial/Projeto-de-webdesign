@@ -115,10 +115,6 @@ body {
   }
 }
 
-.linklogin {
-  margin-right: 12px;
-}
-
 .carrinho {
   margin-top: 0px;
   font-family: var(--font-principal);
@@ -791,6 +787,42 @@ body.tema-escuro {
   color: var(--cor-semantica1);
 }
 
+body.tema-escuro .rodape {
+  background-color: var(--cor-semantica3);
+  color: var(--cor-semantica2-padrao);
+}
+
+body.tema-escuro .rodape .rodape-links a,
+body.tema-escuro .rodape .rodape-links a:visited,
+body.tema-escuro .rodape .rodape-copy {
+  color: var(--cor-semantica2-padrao);
+}
+
+body.tema-escuro .rodape .rodape-links a:hover {
+  color: var(--cor-secundaria);
+}
+
+body.tema-escuro .botao-confirmar:hover {
+  color: var(--cor-semantica1-padrao);
+}
+
+body.tema-escuro .menu-dropdown-toggle,
+body.tema-escuro .tema-toggle {
+  border-color: var(--cor-semantica3);
+}
+
+body.tema-escuro .tema-toggle {
+  box-shadow: 0 3px 0 var(--cor-semantica3);
+}
+
+body.tema-escuro .tema-toggle:hover {
+  box-shadow: 0 5px 0 var(--cor-semantica3);
+}
+
+body.tema-escuro .tema-toggle:active {
+  box-shadow: 0 1px 0 var(--cor-semantica3);
+}
+
 .menu-dropdown-inicializado .generos {
   max-height: 0;
   overflow: hidden;
@@ -1252,5 +1284,4 @@ body.tema-escuro .tema-toggle {
   .resumo_card {
     padding: 16px;
   }
-}
 }

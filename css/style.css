@@ -678,7 +678,7 @@ body {
   color: var(--cor-semantica1);
   text-decoration: none;
   border-radius: 7px;
-  border: solid 1px black;
+  border: solid 1px var(--cor-semantica1);
 }
 
 .botao-comprar:hover {

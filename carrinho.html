@@ -73,22 +73,26 @@
       <ul>
         <li>
           <div class="cep_carrinho">
-            <img src="medias/location.png" alt="" />
-            Envie para o CEP:
-            <input
-              type="text"
-              id="cep"
-              name="cep"
-              placeholder="59000-000"
-              maxlength="9"
-              size="9"
-              inputmode="numeric"
-              pattern="\d{5}-\d{3}"
-              title="Use o formato 59000-000"
-              autocomplete="postal-code"
-              required
-            />
-            <button type="submit">OK</button>
+            <form action="#" method="get">
+              <label for="cep-entrega">
+                <img src="medias/location.png" alt="" />
+                Envie para o CEP:
+              </label>
+              <input
+                type="text"
+                id="cep-entrega"
+                name="cep"
+                placeholder="59000-000"
+                maxlength="9"
+                size="9"
+                inputmode="numeric"
+                pattern="\d{5}-\d{3}"
+                title="Use o formato 59000-000"
+                autocomplete="postal-code"
+                required
+              />
+              <button type="submit">OK</button>
+            </form>
           </div>
         </li>
       </ul>
@@ -110,6 +114,7 @@
 
               <div class="produto_rodape">
                 <div class="produto_quantidade">
+                  <label for="quantidade">Quantidade</label>
                   <select
                     name="quantidade"
                     id="quantidade"

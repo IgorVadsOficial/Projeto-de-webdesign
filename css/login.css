@@ -38,8 +38,8 @@
 
 .pagina-login legend {
   display: table;
-  margin: 0 auto 20px;
-  padding: 9px 24px;
+  margin: 0px auto 0px;
+  padding: 0px 24px;
   border-radius: 999px;
   background-color: var(--cor-semantica3);
   color: var(--cor-semantica2);
@@ -84,6 +84,8 @@
   padding: 10px;
   font-family: inherit;
   font-size: var(--corpo);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease,
+    background-color 0.2s ease;
 }
 
 .pagina-login input[type="checkbox"] {
@@ -102,10 +104,13 @@
   font-size: var(--texto1);
   font-weight: bold;
   cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .pagina-login button:hover {
   color: var(--cor-semantica2);
+  transform: translateY(-2px);
 }
 
 .pagina-login .resetar {
@@ -119,6 +124,8 @@
   font-size: var(--texto1);
   font-weight: bold;
   cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .pagina-login select,
@@ -131,6 +138,24 @@
   background-color: var(--cor-semantica2);
   font-family: inherit;
   font-size: var(--corpo);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.pagina-login input:focus-visible,
+.pagina-login select:focus-visible,
+.pagina-login textarea:focus-visible,
+.pagina-login button:focus-visible {
+  outline: 3px solid var(--cor-secundaria);
+  outline-offset: 2px;
+  border-color: var(--cor-semantica1);
+}
+
+.pagina-login input:invalid,
+.pagina-login select:invalid,
+.pagina-login textarea:invalid {
+  border-color: var(--cor-semantica1);
+  background-color: var(--cor-secundaria);
 }
 
 .pagina-login textarea {

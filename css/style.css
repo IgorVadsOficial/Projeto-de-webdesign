@@ -6,12 +6,9 @@
   --cor-semantica1: #131313; /* Preto suave (18,5:1 com branco) */
   --cor-semantica2: #fefefe; /* Branco suave */
   --cor-semantica3: #4a4a4a; /* Cinza escuro (8,8:1 com branco) */
-  --cor-semantica1-fixa: #131313;
-  --cor-semantica1-padrao: var(--cor-semantica1);
-  --cor-semantica2-padrao: var(--cor-semantica2);
   --cor-erro: #a00000;
   --cor-sucesso: #145c2e;
-  
+
   --font-principal: "Nunito", sans-serif;
   --titulo: 32px;
   --subtitulo: 20px;
@@ -196,12 +193,13 @@ body {
   h2 {
     color: var(--cor-semantica3);
     margin-right: 90px;
-    margin-bottom: 100px;
+    margin-bottom: 2px;
   }
 
   h3 {
     color: var(--cor-semantica3);
-    margin-bottom: 5px;
+    margin-bottom: 0px;
+    color: var(--cor-principal);
   }
   h1 {
     margin-top: 0px;
@@ -297,7 +295,7 @@ body {
 
 .titulo_descricao {
   margin-left: 10px;
-  margin-bottom: 10px;
+  margin-bottom: 0px;
 }
 
 .carrinho_de_compra {
@@ -416,6 +414,16 @@ body {
       color: var(--cor-semantica3);
     }
   }
+}
+
+.carrinho_de_compra .cep_carrinho button[type="submit"] {
+  background-color: var(--cor-secundaria);
+  color: var(--cor-semantica1);
+  border: none;
+  border-radius: 4px;
+  padding: 2px 3px;
+  cursor: pointer;
+  font-weight: bold;
 }
 
 .carrinho_de_compra {
@@ -624,7 +632,7 @@ body {
 
 .vitrine {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
   gap: 24px;
   margin-top: 24px;
 }
@@ -717,13 +725,13 @@ body {
   background-color: var(--cor-principal);
 }
 
-  hr {
-    border: none;
-    border-top: 1px solid var(--cor-semantica2);
-  }
+hr {
+  border: none;
+  border-top: 1px solid var(--cor-semantica2);
+}
 
-.menu-dropdown-toggle {
-  display: block;
+.menu_sanduiche {
+  display: none;
   margin: 8px auto;
   padding: 8px 18px;
   border: 1px solid var(--cor-semantica1);
@@ -735,106 +743,10 @@ body {
   cursor: pointer;
 }
 
-.tema-toggle {
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-start;
-  min-height: 44px;
-  padding: 8px 16px;
-  border: 1px solid var(--cor-semantica1);
-  border-radius: 999px;
-  background-color: var(--cor-secundaria);
-  color: var(--cor-semantica1);
-  font: inherit;
-  font-size: var(--corpo);
-  font-weight: 800;
-  white-space: nowrap;
-  cursor: pointer;
-  box-shadow: 0 3px 0 var(--cor-semantica1);
-}
-
-.tema-list-item {
-  flex: 0 0 auto;
-}
-
-.tema-toggle:focus-visible {
-  outline: 3px solid var(--cor-semantica2);
-  outline-offset: 4px;
-}
-
-.menu-dropdown-toggle:focus-visible,
+.menu_sanduiche:focus-visible,
 .generos a:focus-visible {
   outline: 3px solid var(--cor-semantica1);
   outline-offset: 3px;
-}
-
-body.tema-escuro {
-  --cor-semantica1: var(--cor-semantica2-padrao);
-  --cor-semantica2: var(--cor-semantica1-padrao);
-  background-color: var(--cor-semantica2);
-  color: var(--cor-semantica1);
-}
-
-body.tema-escuro .rodape {
-  background-color: var(--cor-semantica3);
-  color: var(--cor-semantica2-padrao);
-}
-
-body.tema-escuro .rodape .rodape-links a,
-body.tema-escuro .rodape .rodape-links a:visited,
-body.tema-escuro .rodape .rodape-copy {
-  color: var(--cor-semantica2-padrao);
-}
-
-body.tema-escuro .rodape .rodape-links a:hover {
-  color: var(--cor-secundaria);
-}
-
-body.tema-escuro .botao-confirmar:hover {
-  color: var(--cor-semantica1-padrao);
-}
-
-body.tema-escuro .generos li,
-body.tema-escuro .generos li a,
-body.tema-escuro .generos li a:visited {
-  color: var(--cor-semantica2-padrao);
-}
-
-body.tema-escuro .menu-dropdown-toggle,
-body.tema-escuro .tema-toggle {
-  border-color: var(--cor-semantica3);
-  color: var(--cor-semantica1-padrao);
-}
-
-body.tema-escuro .tema-toggle {
-  box-shadow: 0 3px 0 var(--cor-semantica3);
-}
-
-body.tema-escuro legend,
-body.tema-escuro .pagina-login legend {
-  color: var(--cor-semantica2-padrao);
-}
-
-body.tema-escuro h1 {
-  color: var(--cor-semantica2-padrao);
-}
-
-body.tema-escuro .catalogo-cabecalho h1 {
-  color: var(--cor-secundaria);
-}
-
-body.tema-escuro .rodape-copy,
-body.tema-escuro .produto_descricao,
-body.tema-escuro .preco_cartao,
-body.tema-escuro .produto-descricao,
-body.tema-escuro .carrinho_de_compra .produto_no_carrinho .produto_descricao,
-body.tema-escuro .carrinho_de_compra .produto_no_carrinho .preco_cartao,
-body.tema-escuro .resumo_linha,
-body.tema-escuro .subtitulo-contato,
-body.tema-escuro .pagina-login .subtitulo-contato,
-body.tema-escuro #produto h2,
-body.tema-escuro #produto h3 {
-  color: var(--cor-secundaria);
 }
 
 .menu-dropdown-inicializado .generos {
@@ -842,7 +754,10 @@ body.tema-escuro #produto h3 {
   overflow: hidden;
   opacity: 0;
   visibility: hidden;
-  transition: max-height 350ms ease, opacity 250ms ease, visibility 0s linear 350ms;
+  transition:
+    max-height 350ms ease,
+    opacity 250ms ease,
+    visibility 0s linear 350ms;
 }
 
 .menu-dropdown-inicializado.menu-aberto .generos {
@@ -900,41 +815,6 @@ body.tema-escuro #produto h3 {
     animation: none;
     transition: none;
   }
-}
-
-body.tema-escuro .cep button[type="submit"],
-body.tema-escuro .botao_comprar,
-body.tema-escuro .botao_comprar a,
-body.tema-escuro .carrinho,
-body.tema-escuro .carrinho a,
-body.tema-escuro .continuar,
-body.tema-escuro .btn-continuar:not(.btn-continuar-vazio),
-body.tema-escuro .botao-comprar,
-body.tema-escuro .botao-comprar a,
-body.tema-escuro .botao-comprar:hover,
-body.tema-escuro .botao-comprar a:hover,
-body.tema-escuro .botao_comprar a:hover,
-body.tema-escuro .carrinho a:hover,
-body.tema-escuro .botao-confirmar:not(:hover),
-body.tema-escuro .pagina-login .resetar,
-body.tema-escuro .menu-dropdown-toggle,
-body.tema-escuro .tema-toggle {
-  color: var(--cor-semantica1-fixa);
-}
-
-body.tema-escuro input:user-invalid,
-body.tema-escuro select:user-invalid,
-body.tema-escuro textarea:user-invalid {
-  color: var(--cor-semantica1-fixa);
-}
-
-body.tema-escuro .btn-continuar-vazio {
-  color: var(--cor-secundaria);
-}
-
-body.tema-escuro .cabecalho .carrinho,
-body.tema-escuro .cabecalho .carrinho a {
-  color: var(--cor-semantica1-fixa);
 }
 
 @media (min-width: 1401px) {
@@ -1219,6 +1099,20 @@ body.tema-escuro .cabecalho .carrinho a {
   }
 }
 
+@media (max-width: 768px) {
+  .menu_sanduiche {
+    display: block;
+  }
+
+  .generos {
+    display: none;
+  }
+
+  .generos.aberto {
+    display: block;
+  }
+}
+
 @media (max-width: 760px) {
   .navegacao {
     gap: 12px 20px;
@@ -1400,4 +1294,9 @@ body.tema-escuro .cabecalho .carrinho a {
   .resumo_card {
     padding: 16px;
   }
+}
+
+.preco_produto {
+  font-size: var(--titulo);
+  margin-top: 8px;
 }

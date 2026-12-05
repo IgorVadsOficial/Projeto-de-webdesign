@@ -50,7 +50,7 @@ function setupThemeToggle() {
 
   function applyTheme(isDark) {
     document.body.classList.toggle("tema-escuro", isDark);
-    toggle.textContent = isDark ? "🌙 Tema escuro" : "☀️ Tema claro";
+    toggle.textContent = isDark ? "🌑 Tema escuro" : "☀️ Tema claro";
     toggle.setAttribute("aria-label", isDark ? "Tema atual: escuro" : "Tema atual: claro");
     toggle.setAttribute("aria-pressed", String(isDark));
   }

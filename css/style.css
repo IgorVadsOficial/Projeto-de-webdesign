@@ -903,6 +903,41 @@ body.tema-escuro .tema-toggle {
   color: var(--cor-semantica3);
 }
 
+@media (min-width: 1401px) {
+  .carrinho_de_compra > .produto_carrinho {
+    display: grid;
+    grid-template-columns: max-content max-content;
+    grid-template-rows: auto auto;
+    align-items: start;
+    gap: 20px 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .carrinho_de_compra .cep_item {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    padding: 0;
+  }
+
+  .carrinho_de_compra .produto_item {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .carrinho_de_compra .resumo_pedido {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .carrinho_de_compra .resumo_card {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+  }
+}
+
 @media (max-width: 1400px) {
   .navegacao {
     flex-wrap: wrap;
@@ -1010,10 +1045,6 @@ body.tema-escuro .tema-toggle {
     padding: 0;
   }
 
-  .carrinho_de_compra > ul:first-child {
-    margin-bottom: 16px;
-  }
-
   .carrinho_de_compra .cep_carrinho {
     box-sizing: border-box;
     margin: 0;
@@ -1037,15 +1068,32 @@ body.tema-escuro .tema-toggle {
   .carrinho_de_compra .produto_carrinho {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(240px, 320px);
+    grid-template-rows: auto auto;
     align-items: start;
-    gap: 16px;
+    gap: 20px 16px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .carrinho_de_compra .cep_item {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    list-style: none;
+    margin: 0;
     padding: 0;
   }
 
   .carrinho_de_compra .produto_carrinho .produto_item {
+    grid-column: 1;
+    grid-row: 2;
     min-width: 0;
     margin: 0;
     padding: 0;
+  }
+
+  .carrinho_de_compra .produto_carrinho .resumo_pedido {
+    grid-column: 2;
+    grid-row: 2;
   }
 
   .carrinho_de_compra .produto_no_carrinho {
@@ -1218,6 +1266,21 @@ body.tema-escuro .tema-toggle {
 
   .carrinho_de_compra .produto_carrinho {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .carrinho_de_compra .cep_item {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .carrinho_de_compra .produto_carrinho .produto_item {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .carrinho_de_compra .produto_carrinho .resumo_pedido {
+    grid-column: 1;
+    grid-row: 3;
   }
 }
 

@@ -750,23 +750,10 @@ body {
   white-space: nowrap;
   cursor: pointer;
   box-shadow: 0 3px 0 var(--cor-semantica1);
-  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
 }
 
 .tema-list-item {
   flex: 0 0 auto;
-}
-
-.tema-toggle:hover {
-  filter: brightness(1.05);
-  transform: translateY(-2px);
-  box-shadow: 0 5px 0 var(--cor-semantica1);
-  cursor: pointer;
-}
-
-.tema-toggle:active {
-  transform: translateY(1px);
-  box-shadow: 0 1px 0 var(--cor-semantica1);
 }
 
 .tema-toggle:focus-visible {
@@ -806,21 +793,20 @@ body.tema-escuro .botao-confirmar:hover {
   color: var(--cor-semantica1-padrao);
 }
 
+body.tema-escuro .generos li,
+body.tema-escuro .generos li a,
+body.tema-escuro .generos li a:visited {
+  color: var(--cor-semantica2-padrao);
+}
+
 body.tema-escuro .menu-dropdown-toggle,
 body.tema-escuro .tema-toggle {
   border-color: var(--cor-semantica3);
+  color: var(--cor-semantica1-padrao);
 }
 
 body.tema-escuro .tema-toggle {
   box-shadow: 0 3px 0 var(--cor-semantica3);
-}
-
-body.tema-escuro .tema-toggle:hover {
-  box-shadow: 0 5px 0 var(--cor-semantica3);
-}
-
-body.tema-escuro .tema-toggle:active {
-  box-shadow: 0 1px 0 var(--cor-semantica3);
 }
 
 .menu-dropdown-inicializado .generos {
@@ -889,18 +875,19 @@ body.tema-escuro .tema-toggle:active {
 }
 
 body.tema-escuro .cep button[type="submit"],
-body.tema-escuro .carrinho,
-body.tema-escuro .carrinho a,
 body.tema-escuro .botao_comprar,
 body.tema-escuro .botao_comprar a,
 body.tema-escuro .continuar,
 body.tema-escuro .btn-continuar:not(.btn-continuar-vazio),
 body.tema-escuro .botao-comprar,
 body.tema-escuro .botao-confirmar:not(:hover),
-body.tema-escuro .pagina-login .resetar,
-body.tema-escuro .menu-dropdown-toggle,
-body.tema-escuro .tema-toggle {
+body.tema-escuro .pagina-login .resetar {
   color: var(--cor-semantica3);
+}
+
+body.tema-escuro .cabecalho .carrinho,
+body.tema-escuro .cabecalho .carrinho a {
+  color: var(--cor-semantica1-padrao);
 }
 
 @media (max-width: 1400px) {

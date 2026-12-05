@@ -615,7 +615,19 @@ body {
 }
 
 .vitrine {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
   margin-top: 24px;
+}
+
+.vitrine .produto-card {
+  margin-bottom: 0;
+}
+
+.vitrine .produto-imagem {
+  box-sizing: border-box;
+  width: 100%;
 }
 
 .produto-card {

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato | ShopTech</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/login.css" />
+    <link rel="shortcut icon" href="medias/favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="cabecalho">
+      <section>
+        <ul class="navegacao">
+          <li class="home">
+            <a href="index.html">
+              <img src="medias/programming.png" alt="Logo da ShopTech" />
+            </a>
+          </li>
+          <li class="cep">
+            <form id="form-cep" action="#" method="get">
+              <label for="cep">
+                <img src="medias/maps-and-flags.png" alt="" />
+                <strong>Digite o CEP:</strong>
+              </label>
+              <br />
+              <input
+                type="text"
+                id="cep"
+                name="cep"
+                placeholder="59000-000"
+                maxlength="9"
+                size="9"
+                inputmode="numeric"
+                pattern="\d{5}-\d{3}"
+                title="Use o formato 59000-000"
+                autocomplete="postal-code"
+                required
+              />
+              <button type="submit">OK</button>
+            </form>
+          </li>
+          <li class="login">
+            <img src="medias/login.png" alt="" />
+            <a href="login.html" class="linklogin"><strong>Entre</strong></a>
+            ou
+            <br />
+            <a href="register.html"><strong>Cadastre-se</strong></a>
+          </li>
+          <li>
+            <button class="carrinho">
+              <a href="carrinho.html">Carrinho <img src="medias/cart.png" alt="" /></a>
+            </button>
+          </li>
+        </ul>
+        <hr />
+        <nav class="generos">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="informatica.html">Informática</a></li>
+            <li><a href="eletrodomesticos.html">Eletrodomésticos</a></li>
+            <li><a href="smartphones.html">Smartphones</a></li>
+            <li><a href="tv.html">TV e Video</a></li>
+            <li><a href="contato.html" aria-current="page">Contato</a></li>
+          </ul>
+        </nav>
+      </section>
+    </header>
+
+    <main class="pagina-login">
+      <fieldset>
+        <legend>Fale com ShopTech: </legend>
+        <img src="medias/programming.png" alt="Logo da ShopTech" />
+
+        <div>
+          <h1>Contato: </h1>
+        </div>
+
+        <p class="subtitulo-contato">
+          Preencha os campos abaixo para enviar sua dúvida ou solicitação.
+        </p>
+
+        <form action="#" method="post">
+          <label for="nome">Nome completo</label>
+          <br />
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Digite o seu nome"
+            minlength="2"
+            maxlength="80"
+            autocomplete="name"
+            required
+          />
+          <br />
+
+          <label for="email">E-mail</label>
+          <br />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Digite o seu e-mail"
+            autocomplete="email"
+            required
+          />
+          <br />
+
+          <label for="telefone">Telefone</label>
+          <br />
+          <input
+            type="tel"
+            id="telefone"
+            name="telefone"
+            placeholder="(11) 91234-5678"
+            maxlength="15"
+            pattern="\(\d{2}\) \d{4,5}-\d{4}"
+            title="Use o formato (11) 91234-5678"
+            autocomplete="tel-national"
+            inputmode="numeric"
+            required
+          />
+          <br />
+
+          <label for="assunto">Assunto</label>
+          <br />
+          <select id="assunto" name="assunto" required>
+            <option value="" disabled selected>Selecione um assunto</option>
+            <option value="pedido">Dúvida sobre pedido</option>
+            <option value="produto">Informações sobre produto</option>
+            <option value="troca">Troca ou devolução</option>
+            <option value="outro">Outro assunto</option>
+          </select>
+          <br />
+          <br>
+          <div role="radiogroup" aria-labelledby="retorno-titulo">
+            <span class="rotulo" id="retorno-titulo">
+              Como prefere receber retorno?
+            </span>
+            <br />
+            <input
+              type="radio"
+              id="retorno-email"
+              name="preferencia_retorno"
+              value="email"
+              required
+            />
+            <label class="opcao" for="retorno-email">E-mail</label>
+            <input
+              type="radio"
+              id="retorno-telefone"
+              name="preferencia_retorno"
+              value="telefone"
+            />
+            <label class="opcao" for="retorno-telefone">Telefone</label>
+          </div>
+          <br>
+          <label for="mensagem">Mensagem</label>
+          <br />
+          <textarea
+            id="mensagem"
+            name="mensagem"
+            rows="6"
+            minlength="10"
+            maxlength="1000"
+            placeholder="Escreva sua mensagem (de 10 a 1000 caracteres)"
+            required
+          ></textarea>
+          <br />
+          <input
+            type="checkbox"
+            id="autorizacao"
+            name="autorizacao"
+            value="sim"
+            required
+          />
+          <label for="autorizacao">
+            Li e aceito os termos de serviço.
+          </label>
+          <br />
+
+          <button class="resetar" type="reset">Limpar</button>
+          <button class="enviar" type="submit">Enviar</button>
+        </form>
+      </fieldset>
+    </main>
+
+    <footer class="rodape">
+      <div class="rodape-conteudo">
+        <p class="rodape-marca"><a href="index.html">ShopTech</a></p>
+
+        <ul class="rodape-links">
+          <li><a href="informatica.html">Informática</a></li>
+          <li><a href="eletrodomesticos.html">Eletrodomésticos</a></li>
+          <li><a href="smartphones.html">Smartphones</a></li>
+          <li><a href="tv.html">TV e Video</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+        </ul>
+
+        <p class="rodape-copy">
+          © 2026 ShopTech. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("telefone").addEventListener("input", (e) => {
+        let v = e.target.value.replace(/\D/g, "").slice(0, 11);
+        if (v.length > 10) v = v.replace(/^(\d{2})(\d{5})(\d{4})$/, "($1) $2-$3");
+        else if (v.length > 6) v = v.replace(/^(\d{2})(\d{4})(\d{0,4})$/, "($1) $2-$3");
+        else if (v.length > 2) v = v.replace(/^(\d{2})(\d{0,5})$/, "($1) $2");
+        else if (v.length > 0) v = v.replace(/^(\d*)$/, "($1");
+        e.target.value = v;
+      });
+    </script>
+  </body>
+</html>

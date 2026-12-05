@@ -1,25 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="medias/favicon.ico" type="image/x-icon">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="shortcut icon" href="medias/favicon.ico" type="image/x-icon" />
     <title>TV e Vídeo | ShopTech</title>
-</head>
-<body>
+  </head>
+  <body>
     <header class="cabecalho">
       <section>
         <ul class="navegacao">
           <li class="home">
-            <a href="index.html"><img src="medias/programming.png" alt="logo do ShopTech"/></a>
+            <a href="index.html"
+              ><img src="medias/programming.png" alt="logo do ShopTech"
+            /></a>
           </li>
           <li class="cep">
             <form id="form-cep" action="#" method="get">
-            <label for="cep">
-            <img src="medias/maps-and-flags.png" alt="" />
-            <strong>Digite o CEP:</strong></label>
-            <br/>
+              <label for="cep">
+                <img src="medias/maps-and-flags.png" alt="" />
+                <strong>Digite o CEP:</strong></label
+              >
+              <br />
               <input
                 type="text"
                 id="cep"
@@ -36,25 +39,22 @@
               <button type="submit">OK</button>
             </form>
           </li>
-          <li class="tema-list-item">
-            <button class="tema-toggle" type="button" aria-label="Tema atual: claro" aria-pressed="false">
-              🌇 Tema claro
-            </button>
-          </li>
           <li class="login">
             <img src="medias/login.png" alt="" />
             <a href="login.html" class="linklogin"><strong>Entre</strong></a>
             ou
-            <br/>
+            <br />
             <a href="register.html"><strong>Cadastre-se</strong></a>
           </li>
           <li>
             <button class="carrinho">
-              <a href="carrinho.html">Carrinho <img src="medias/cart.png" alt=""/></a>
+              <a href="carrinho.html"
+                >Carrinho <img src="medias/cart.png" alt=""
+              /></a>
             </button>
           </li>
         </ul>
-        <hr>
+        <hr />
         <button class="menu-dropdown-toggle" type="button">☰</button>
         <nav class="generos">
           <ul>
@@ -69,72 +69,169 @@
     </header>
 
     <main class="catalogo">
-        <div class="catalogo-cabecalho">
-            <h1>TV e Vídeo</h1>
-            <p class="introducao">Televisores para assistir a filmes, séries e programação.</p>
-        </div>
-        <section class="vitrine" aria-label="Produtos de TV e vídeo">
-            <article class="produto-card">
-                <a class="produto-imagem" href="produtos/samsung-crystal-uhd-du8000-50.html">
-                    <img src="medias/samsung-crystal-uhd-4k.png" alt="Smart TV Samsung Crystal UHD DU8000 50 polegadas">
-                </a>
-<div class="produto-info">
-                    <h2><a class="link-produto" href="produtos/samsung-crystal-uhd-du8000-50.html">Crystal UHD DU8000 50"</a></h2>
-                    <p class="produto-descricao">Smart TV Samsung Crystal UHD da série DU8000.</p>
-                    <ul class="especificacoes"><li>Tela 4K UHD</li><li>Smart TV</li><li>Conexão Wi-Fi</li></ul>
-                    <p><strong>Preço ilustrativo: R$ 2.699,00</strong></p>
-                    <a class="botao-comprar" href="carrinhos/samsung-crystal-uhd-du8000-50_carrinho.html">Adicionar ao carrinho</a>
-                </div>
-            </article>
-            <article class="produto-card">
-                <a class="produto-imagem" href="produtos/lg-uhd-ut8050-50.html">
-                    <img src="medias/LG-UHD-UT8050.png" alt="Smart TV LG UHD UT8050 50 polegadas">
-                </a>
-<div class="produto-info">
-                    <h2><a class="link-produto" href="produtos/lg-uhd-ut8050-50.html">LG UHD UT8050 50"</a></h2>
-                    <p class="produto-descricao">Smart TV LG UHD da linha UT8050 com sistema webOS.</p>
-                    <ul class="especificacoes"><li>Tela 4K UHD</li><li>Sistema webOS</li><li>Assistentes de voz</li></ul>
-                    <p><strong>Preço ilustrativo: R$ 2.799,00</strong></p>
-                    <a class="botao-comprar" href="carrinhos/lg-uhd-ut8050-50_carrinho.html">Adicionar ao carrinho</a>
-                </div>
-            </article>
-            <article class="produto-card">
-                <a class="produto-imagem" href="produtos/tcl-qled-c655-55.html">
-                    <img src="medias/tcl-qled-c655-55.png" alt="Smart TV TCL QLED C655 55 polegadas">
-                </a>
-<div class="produto-info">
-                    <h2><a class="link-produto" href="produtos/tcl-qled-c655-55.html">TCL QLED C655 55"</a></h2>
-                    <p class="produto-descricao">Smart TV TCL com painel QLED e resolução 4K.</p>
-                    <ul class="especificacoes"><li>Tela QLED 4K</li><li>Google TV</li><li>Compatível com HDR</li></ul>
-                    <p><strong>Preço ilustrativo: R$ 2.499,00</strong></p>
-                    <a class="botao-comprar" href="carrinhos/tcl-qled-c655-55_carrinho.html">Adicionar ao carrinho</a>
-                </div>
-            </article>
-            <article class="produto-card">
-                <a class="produto-imagem" href="produtos/philips-ambilight-pug7908-50.html">
-                    <img src="medias/philips-ambilight-pug7908-50.png" alt="Smart TV Philips Ambilight PUG7908 50 polegadas">
-                </a>
-<div class="produto-info">
-                    <h2><a class="link-produto" href="produtos/philips-ambilight-pug7908-50.html">Philips Ambilight PUG7908 50"</a></h2>
-                    <p class="produto-descricao">Smart TV Philips com iluminação Ambilight e sistema Google TV.</p>
-                    <ul class="especificacoes"><li>Tela 4K UHD</li><li>Iluminação Ambilight</li><li>Google TV</li></ul>
-                    <p><strong>Preço ilustrativo: R$ 3.199,00</strong></p>
-                    <a class="botao-comprar" href="carrinhos/philips-ambilight-pug7908-50_carrinho.html">Adicionar ao carrinho</a>
-                </div>
-            </article>
-            <article class="produto-card">
-                <a class="produto-imagem" href="produtos/hisense-a6n-55.html">
-                    <img src="medias/hisense-a6n-55.png" alt="Smart TV Hisense A6N 55 polegadas">
-                </a>
-<div class="produto-info">
-                    <h2><a class="link-produto" href="produtos/hisense-a6n-55.html">Hisense A6N 55"</a></h2>
-                    <p class="produto-descricao">Smart TV Hisense da série A6N com resolução 4K.</p>
-                    <ul class="especificacoes"><li>Tela 4K UHD</li><li>Smart TV</li><li>Compatível com HDR</li></ul>
-                    <p><strong>Preço ilustrativo: R$ 2.199,00</strong></p>
-                    <a class="botao-comprar" href="carrinhos/hisense-a6n-55_carrinho.html">Adicionar ao carrinho</a>
-                </div>
-            </article>
-        </section>
+      <div class="catalogo-cabecalho">
+        <h1>TV e Vídeo</h1>
+        <p class="introducao">
+          Televisores para assistir a filmes, séries e programação.
+        </p>
+      </div>
+      <section class="vitrine" aria-label="Produtos de TV e vídeo">
+        <article class="produto-card">
+          <a
+            class="produto-imagem"
+            href="produtos/samsung-crystal-uhd-du8000-50.html"
+          >
+            <img
+              src="medias/samsung-crystal-uhd-4k.png"
+              alt="Smart TV Samsung Crystal UHD DU8000 50 polegadas"
+            />
+          </a>
+          <div class="produto-info">
+            <h2>
+              <a
+                class="link-produto"
+                href="produtos/samsung-crystal-uhd-du8000-50.html"
+                >Crystal UHD DU8000 50"</a
+              >
+            </h2>
+            <p class="produto-descricao">
+              Smart TV Samsung Crystal UHD da série DU8000.
+            </p>
+            <ul class="especificacoes">
+              <li>Tela 4K UHD</li>
+              <li>Smart TV</li>
+              <li>Conexão Wi-Fi</li>
+            </ul>
+            <p><strong>Preço ilustrativo: R$ 2.699,00</strong></p>
+            <a
+              class="botao-comprar"
+              href="carrinhos/samsung-crystal-uhd-du8000-50_carrinho.html"
+              >Adicionar ao carrinho</a
+            >
+          </div>
+        </article>
+        <article class="produto-card">
+          <a class="produto-imagem" href="produtos/lg-uhd-ut8050-50.html">
+            <img
+              src="medias/LG-UHD-UT8050.png"
+              alt="Smart TV LG UHD UT8050 50 polegadas"
+            />
+          </a>
+          <div class="produto-info">
+            <h2>
+              <a class="link-produto" href="produtos/lg-uhd-ut8050-50.html"
+                >LG UHD UT8050 50"</a
+              >
+            </h2>
+            <p class="produto-descricao">
+              Smart TV LG UHD da linha UT8050 com sistema webOS.
+            </p>
+            <ul class="especificacoes">
+              <li>Tela 4K UHD</li>
+              <li>Sistema webOS</li>
+              <li>Assistentes de voz</li>
+            </ul>
+            <p><strong>Preço ilustrativo: R$ 2.799,00</strong></p>
+            <a
+              class="botao-comprar"
+              href="carrinhos/lg-uhd-ut8050-50_carrinho.html"
+              >Adicionar ao carrinho</a
+            >
+          </div>
+        </article>
+        <article class="produto-card">
+          <a class="produto-imagem" href="produtos/tcl-qled-c655-55.html">
+            <img
+              src="medias/tcl-qled-c655-55.png"
+              alt="Smart TV TCL QLED C655 55 polegadas"
+            />
+          </a>
+          <div class="produto-info">
+            <h2>
+              <a class="link-produto" href="produtos/tcl-qled-c655-55.html"
+                >TCL QLED C655 55"</a
+              >
+            </h2>
+            <p class="produto-descricao">
+              Smart TV TCL com painel QLED e resolução 4K.
+            </p>
+            <ul class="especificacoes">
+              <li>Tela QLED 4K</li>
+              <li>Google TV</li>
+              <li>Compatível com HDR</li>
+            </ul>
+            <p><strong>Preço ilustrativo: R$ 2.499,00</strong></p>
+            <a
+              class="botao-comprar"
+              href="carrinhos/tcl-qled-c655-55_carrinho.html"
+              >Adicionar ao carrinho</a
+            >
+          </div>
+        </article>
+        <article class="produto-card">
+          <a
+            class="produto-imagem"
+            href="produtos/philips-ambilight-pug7908-50.html"
+          >
+            <img
+              src="medias/philips-ambilight-pug7908-50.png"
+              alt="Smart TV Philips Ambilight PUG7908 50 polegadas"
+            />
+          </a>
+          <div class="produto-info">
+            <h2>
+              <a
+                class="link-produto"
+                href="produtos/philips-ambilight-pug7908-50.html"
+                >Philips Ambilight PUG7908 50"</a
+              >
+            </h2>
+            <p class="produto-descricao">
+              Smart TV Philips com iluminação Ambilight e sistema Google TV.
+            </p>
+            <ul class="especificacoes">
+              <li>Tela 4K UHD</li>
+              <li>Iluminação Ambilight</li>
+              <li>Google TV</li>
+            </ul>
+            <p><strong>Preço ilustrativo: R$ 3.199,00</strong></p>
+            <a
+              class="botao-comprar"
+              href="carrinhos/philips-ambilight-pug7908-50_carrinho.html"
+              >Adicionar ao carrinho</a
+            >
+          </div>
+        </article>
+        <article class="produto-card">
+          <a class="produto-imagem" href="produtos/hisense-a6n-55.html">
+            <img
+              src="medias/hisense-a6n-55.png"
+              alt="Smart TV Hisense A6N 55 polegadas"
+            />
+          </a>
+          <div class="produto-info">
+            <h2>
+              <a class="link-produto" href="produtos/hisense-a6n-55.html"
+                >Hisense A6N 55"</a
+              >
+            </h2>
+            <p class="produto-descricao">
+              Smart TV Hisense da série A6N com resolução 4K.
+            </p>
+            <ul class="especificacoes">
+              <li>Tela 4K UHD</li>
+              <li>Smart TV</li>
+              <li>Compatível com HDR</li>
+            </ul>
+            <p><strong>Preço ilustrativo: R$ 2.199,00</strong></p>
+            <a
+              class="botao-comprar"
+              href="carrinhos/hisense-a6n-55_carrinho.html"
+              >Adicionar ao carrinho</a
+            >
+          </div>
+        </article>
+      </section>
     </main>
 
     <footer class="rodape">
@@ -154,6 +251,6 @@
         </p>
       </div>
     </footer>
-  <script src="js/script.js" defer></script>
-</body>
+    <script src="js/script.js" defer></script>
+  </body>
 </html>

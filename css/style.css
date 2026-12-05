@@ -26,7 +26,8 @@ body {
   list-style: none;
   margin: auto;
   display: flex;
-  gap: 130px;
+  justify-content: space-between;
+  gap: 120px;
 
   li {
     margin-top: 10px;
@@ -574,7 +575,6 @@ body {
 
 .cep label strong,
 .login a strong {
-  text-decoration: underline;
   margin-left: 0px;
 }
 

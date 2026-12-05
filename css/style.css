@@ -729,15 +729,15 @@ body {
   border-radius: 8px;
   background-color: var(--cor-secundaria);
   color: var(--cor-semantica1);
-  font: inherit;
+  font: var(--font-principal);
   font-weight: 700;
   cursor: pointer;
 }
 
 .tema-toggle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
   min-height: 44px;
   padding: 8px 16px;
   border: 1px solid var(--cor-semantica1);
@@ -807,6 +807,15 @@ body.tema-escuro .tema-toggle {
 
 body.tema-escuro .tema-toggle {
   box-shadow: 0 3px 0 var(--cor-semantica3);
+}
+
+body.tema-escuro legend,
+body.tema-escuro .pagina-login legend {
+  color: var(--cor-semantica2-padrao);
+}
+
+body.tema-escuro h1 {
+  color: var(--cor-semantica2-padrao);
 }
 
 .menu-dropdown-inicializado .generos {

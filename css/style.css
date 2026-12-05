@@ -823,6 +823,20 @@ body.tema-escuro .catalogo-cabecalho h1 {
   color: var(--cor-secundaria);
 }
 
+body.tema-escuro .rodape-copy,
+body.tema-escuro .produto_descricao,
+body.tema-escuro .preco_cartao,
+body.tema-escuro .produto-descricao,
+body.tema-escuro .carrinho_de_compra .produto_no_carrinho .produto_descricao,
+body.tema-escuro .carrinho_de_compra .produto_no_carrinho .preco_cartao,
+body.tema-escuro .resumo_linha,
+body.tema-escuro .subtitulo-contato,
+body.tema-escuro .pagina-login .subtitulo-contato,
+body.tema-escuro #produto h2,
+body.tema-escuro #produto h3 {
+  color: var(--cor-secundaria);
+}
+
 .menu-dropdown-inicializado .generos {
   max-height: 0;
   overflow: hidden;
@@ -912,6 +926,10 @@ body.tema-escuro input:user-invalid,
 body.tema-escuro select:user-invalid,
 body.tema-escuro textarea:user-invalid {
   color: var(--cor-semantica1-fixa);
+}
+
+body.tema-escuro .btn-continuar-vazio {
+  color: var(--cor-secundaria);
 }
 
 body.tema-escuro .cabecalho .carrinho,

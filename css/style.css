@@ -558,12 +558,6 @@ body {
     }
   }
 
-  hr {
-    border: none;
-    border-top: 1px solid var(--cor-semantica1);
-    margin: 16px 0px;
-  }
-
   .resumo_total {
     margin-bottom: 0px;
     font-weight: 800px;
@@ -712,7 +706,7 @@ body {
   background-color: var(--cor-principal);
 }
 
-hr {
-  border: none;
-  border-top: 1px solid var(--cor-semantica2);
-}
+  hr {
+    border: none;
+    border-top: 1px solid var(--cor-semantica2);
+  }

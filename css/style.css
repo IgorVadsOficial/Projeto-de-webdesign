@@ -1,11 +1,12 @@
 @import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
 
 :root {
-  --cor-principal: #0b6e99; /* Azul mais escuro (5,6:1 com branco) */
-  --cor-secundaria: #f2c45a; /* Mantido para uso com texto escuro (11,8:1 com #131313) */
-  --cor-semantica1: #131313; /* Preto suave (18,5:1 com branco) */
-  --cor-semantica2: #fefefe; /* Branco suave */
-  --cor-semantica3: #4a4a4a; /* Cinza escuro (8,8:1 com branco) */
+  --cor-principal: #0b6e99; 
+  --cor-secundaria: #f2c45a; 
+  --cor-semantica1: #131313;
+  --cor-semantica2: #fefefe;
+  --cor-semantica3: #4a4a4a;
+  --cor-semantica4: #1d6eb5; 
   --cor-erro: #a00000;
   --cor-sucesso: #145c2e;
 
@@ -496,7 +497,7 @@ body > main {
 }
 
 .catalogo h1 {
-  color: var(--cor-semantica1);
+  color: var(--cor-semantica2);
   font-size: var(--titulo);
 }
 
@@ -505,7 +506,7 @@ body > main {
 }
 
 .catalogo-cabecalho h1 {
-  color: var(--cor-semantica2);
+  color: var(--cor-semantica4);
 }
 
 .catalogo-categoria .catalogo-cabecalho {
@@ -513,13 +514,15 @@ body > main {
 }
 
 .catalogo-categoria .catalogo-cabecalho h1 {
-  color: var(--cor-semantica1);
+  color: var(--cor-semantica2);
 }
 
 .introducao,
 .produto-descricao {
   font-size: var(--corpo);
 }
+
+.introducao {color: var(--cor-semantica2);}
 
 .vitrine {
   display: grid;

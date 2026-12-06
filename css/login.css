@@ -11,7 +11,7 @@
   --titulo: 32px;
   --subtitulo: 20px;
   --corpo: 14px;
-  --texto1: 18px;
+  --alternativo: 18px;
 }
 
 .pagina-login {
@@ -102,7 +102,7 @@
   border: none;
   border-radius: 10px;
   font-family: var(--font-principal);
-  font-size: var(--texto1);
+  font-size: var(--alternativo);
   font-weight: bold;
   cursor: pointer;
   transition:

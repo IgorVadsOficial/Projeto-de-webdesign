@@ -13,7 +13,7 @@
   --titulo: 32px;
   --subtitulo: 20px;
   --corpo: 14px;
-  --texto1: 18px;
+  --alternativo: 18px;
 }
 
 body {
@@ -137,7 +137,7 @@ body > main {
   font-family: var(--font-principal);
   background-color: var(--cor-secundaria);
   border-radius: 8px;
-  font-size: var(--texto1);
+  font-size: var(--alternativo);
 
   width: 130px;
   height: 50px;
@@ -150,7 +150,7 @@ body > main {
 
   img {
     height: 18px;
-    width: 18px;
+    width: auto;
   }
 }
 
@@ -387,13 +387,13 @@ body > main {
 
     .produto_nome {
       margin: 0px;
-      font-size: var(--texto1);
+      font-size: var(--alternativo);
       color: var(--cor-semantica1);
     }
 
     .produto_descricao {
       margin: 0 0 16px;
-      font-size: var(--texto1);
+      font-size: var(--alternativo);
       font-weight: 500;
       color: var(--cor-semantica3);
       max-width: 480px;
@@ -474,7 +474,7 @@ body > main {
       text-align: center;
 
       h1 {
-        font-size: var(--texto1);
+        font-size: var(--alternativo);
       }
 
       img {
@@ -510,7 +510,7 @@ body > main {
   select {
     padding: 10px;
     font-family: var(--font-principal);
-    font-size: var(--texto1);
+    font-size: var(--alternativo);
     font-weight: bold;
     color: var(--cor-semantica1);
     background: var(--cor-semantica2);
@@ -520,7 +520,7 @@ body > main {
   }
 
   .preco_cartao {
-    font-size: var(--texto1);
+    font-size: var(--alternativo);
     font-weight: 500px;
     color: var(--cor-semantica3);
   }
@@ -528,7 +528,7 @@ body > main {
 
 .carrinho_de_compra .produto_no_carrinho .preco_pix,
 .carrinho_de_compra .preco_pix {
-  font-size: var(--texto1);
+  font-size: var(--alternativo);
   font-weight: 800px;
   color: var(--cor-semantica1);
 }
@@ -542,7 +542,7 @@ body > main {
 
   .resumo_linha {
     margin-bottom: 8px;
-    font-size: var(--texto1);
+    font-size: var(--alternativo);
     font-weight: 500;
     color: var(--cor-semantica3);
 
@@ -704,7 +704,7 @@ body > main {
 
 .tabela-especificacoes caption {
   font-weight: bold;
-  font-size: var(--texto1);
+  font-size: var(--alternativo);
   margin-bottom: 10px;
 }
 
@@ -1243,7 +1243,7 @@ hr {
   }
 
   #produto h2 {
-    font-size: var(--texto1);
+    font-size: var(--alternativo);
   }
 
   .ficha-tecnica {

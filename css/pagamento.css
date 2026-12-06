@@ -11,14 +11,14 @@
   --titulo: 32px;
   --subtitulo: 20px;
   --corpo: 14px;
-  --texto1: 18px;
+  --alternativo: 18px;
 }
 
 .pagamento {
   padding: 32px 24px 48px;
   background-color: var(--cor-semantica2);
   color: var(--cor-semantica1);
-  font-size: var(--texto1);
+  font-size: var(--alternativo);
 }
 
 .pagamento .conteudo {
@@ -107,7 +107,7 @@ dd {
   background-color: var(--cor-semantica2);
   color: var(--cor-semantica1);
   font-family: var(--font-principal);
-  font-size: var(--texto1);
+  font-size: var(--alternativo);
 }
 
 .formulario ::placeholder {
@@ -166,7 +166,7 @@ fieldset:has(input:user-invalid) .erro {
   background-color: var(--cor-secundaria);
   color: var(--cor-semantica1);
   font-family: var(--font-principal);
-  font-size: var(--texto1);
+  font-size: var(--alternativo);
   font-weight: 700px;
   cursor: pointer;
 }

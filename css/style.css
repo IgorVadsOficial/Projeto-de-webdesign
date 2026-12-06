@@ -132,7 +132,6 @@ body > main {
 }
 
 .carrinho {
-  margin-top: 0px;
   font-family: var(--font-principal);
   background-color: var(--cor-secundaria);
   border-radius: 8px;
@@ -261,12 +260,11 @@ body > main {
   background-color: var(--cor-semantica1);
   color: var(--cor-semantica2);
   padding: 30px 20px;
-  margin-top: 0px;
   text-align: center;
 
   .rodape-marca {
     font-size: var(--subtitulo);
-    font-weight: 800px;
+    font-weight: 800;
     color: var(--cor-secundaria);
     margin: 0 0 15px;
 
@@ -322,12 +320,13 @@ body > main {
   ul {
     list-style: none;
     margin: 0px;
+    display: flex;
   }
 
   color: var(--cor-semantica1);
   font-family: var(--font-principal);
   font-weight: bold;
-  margin-top: 10px;
+  margin-top: 70px;
   margin-bottom: 10px;
 
   .cep_carrinho {
@@ -347,12 +346,20 @@ body > main {
     padding: 0;
     margin-top: 20px;
     margin-bottom: 20px;
+
+    .produto_item {
+      padding: 0;
+      margin: 0;
+    }
   }
 
   .produto_no_carrinho {
     display: flex;
     gap: 24px;
     padding: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 200px;
     border: 1px solid var(--cor-semantica1);
     border-radius: 10px;
 
@@ -362,98 +369,12 @@ body > main {
       align-items: center;
       gap: 10px;
       width: 150px;
-
-      h1 {
-        margin: 0px;
-        font-size: 18px;
-        color: var(--cor-principal);
-      }
-
-      img {
-        width: auto;
-      }
-    }
-
-    .produto_info {
-      display: flex;
-    }
-
-    .produto_nome {
-      margin: 0px;
-      font-size: var(--alternativo);
-      color: var(--cor-semantica1);
-    }
-
-    .produto_descricao {
-      margin: 0 0 16px;
-      font-size: var(--alternativo);
-      font-weight: 500;
-      color: var(--cor-semantica3);
-      max-width: 480px;
-    }
-
-    .produto_precos {
-      text-align: right;
-
-      p {
-        margin: 0px;
-      }
-    }
-
-  }
-}
-
-.carrinho_de_compra { 
-  
-  margin-top: 70px;
-
-  ul {
-    list-style: none;
-    margin-top: 0px;
-    display: flex;
-  }
-
-  color: var(--cor-semantica1);
-  .carrinho_de_compra {
-    color: var(--cor-semantica1);
-    font-family: var(--font-principal);
-    font-weight: bold;
-    margin-top: 70px;
-    margin-bottom: 10px;
-
-    .cep_carrinho {
-      display: inline-block;
-      padding-left: 45px;
-      padding-right: 60px;
-      border: 1px solid var(--cor-semantica1);
-      border-radius: 10px;
-      margin-left: 10px;
-
-      img {
-        width: auto;
-        height: 13px;
-      }
-    }
-  }
-
-  .produto_carrinho {
-    .produto_item {
-      padding: 0;
-      margin: 0;
-    }
-  }
-
-  .produto_no_carrinho {
-    margin-left: 10px;
-    margin-right: 10px;
-    margin-bottom: 200px;
-
-    .produto_imagem {
-      width: 150px;
       text-align: center;
 
       h1 {
+        margin: 0px;
         font-size: var(--alternativo);
+        color: var(--cor-principal);
       }
 
       img {
@@ -465,7 +386,14 @@ body > main {
     }
 
     .produto_info {
+      display: flex;
       margin-left: 0px;
+    }
+
+    .produto_nome {
+      margin: 0px;
+      font-size: var(--alternativo);
+      color: var(--cor-semantica1);
     }
 
     .produto_quantidade {
@@ -473,9 +401,19 @@ body > main {
     }
 
     .produto_descricao {
+      margin: 0 0 16px;
       font-size: var(--corpo);
       font-weight: 500;
       color: var(--cor-semantica3);
+      max-width: 480px;
+    }
+
+    .produto_precos {
+      text-align: right;
+
+      p {
+        margin: 0px;
+      }
     }
   }
 
@@ -500,7 +438,7 @@ body > main {
 
 .carrinho_de_compra .preco_pix {
   font-size: var(--alternativo);
-  font-weight: 800px;
+  font-weight: 800;
   color: var(--cor-semantica1);
 }
 
@@ -528,19 +466,9 @@ body > main {
 
   .resumo_total {
     margin-bottom: 0px;
-    font-weight: 800px;
+    font-weight: 800;
     color: var(--cor-semantica1);
   }
-}
-
-.continuar {
-  background-color: var(--cor-secundaria);
-  color: var(--cor-semantica1);
-}
-
-.cep label strong,
-.login a strong {
-  margin-left: 0px;
 }
 
 .btn-continuar {
@@ -602,17 +530,12 @@ body > main {
   margin-top: 24px;
 }
 
-.vitrine .produto-card {
-  margin-bottom: 0;
-}
-
 .vitrine .produto-imagem {
   box-sizing: border-box;
   width: 100%;
 }
 
 .produto-card {
-  margin-bottom: 24px;
   padding: 16px;
   border: 1px solid var(--cor-principal);
 }
@@ -703,7 +626,7 @@ hr {
   border-radius: 8px;
   background-color: var(--cor-secundaria);
   color: var(--cor-semantica1);
-  font: var(--font-principal);
+  font-family: var(--font-principal);
   font-weight: 700;
   cursor: pointer;
 }

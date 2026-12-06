@@ -17,10 +17,17 @@
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   margin: 0px;
   font-family: var(--font-principal);
   background-color: var(--cor-semantica2);
   color: var(--cor-semantica1);
+}
+
+body > main {
+  flex: 1;
 }
 
 .cabecalho section {
@@ -89,6 +96,17 @@ body {
   padding: 2px 3px;
   cursor: pointer;
   font-weight: bold;
+}
+
+.cep_carrinho form {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cep_carrinho form label {
+  white-space: nowrap;
 }
 
 .login {
@@ -310,9 +328,9 @@ body {
   margin-bottom: 10px;
 
   .cep_carrinho {
-    padding: 20px;
-    padding-left: 45px;
-    padding-right: 60px;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 16px;
     border: 1px solid var(--cor-semantica1);
     border-radius: 10px;
     margin-left: 0px;
@@ -811,6 +829,7 @@ hr {
     grid-column: 2;
     grid-row: 1;
     justify-self: end;
+    width: 100%;
     margin: 0;
     padding: 0;
   }
@@ -978,16 +997,7 @@ hr {
   }
 
   .carrinho_de_compra .cep_carrinho {
-    box-sizing: border-box;
     margin: 0;
-    padding: 16px;
-  }
-
-  .cep_carrinho form {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
   }
 
   .cep_carrinho input {
@@ -1008,9 +1018,10 @@ hr {
   }
 
   .carrinho_de_compra .cep_item {
-    grid-column: 1 / -1;
+    grid-column: 2;
     grid-row: 1;
     justify-self: center;
+    width: 100%;
     list-style: none;
     margin: 0;
     padding: 0;

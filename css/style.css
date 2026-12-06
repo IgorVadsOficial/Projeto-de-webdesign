@@ -206,22 +206,29 @@ body {
   }
 }
 
-.comprar {
-  ul {
-    list-style: none;
-    margin: 0px;
-    display: flex;
-  }
-  gap: 100px;
-
+#produto .comprar {
+  display: block;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 0;
+  width: 100%;
   font-family: var(--font-principal);
 
+  > li {
+    margin: 0;
+    padding: 0;
+  }
+
   .botao_comprar {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 520px;
+    min-height: 64px;
+    height: auto;
     background-color: var(--cor-secundaria);
-    height: 100px;
-    width: 80%;
     color: var(--cor-semantica1);
-    margin-left: 650px;
+    margin: 0;
     border-radius: 10px;
     font-size: var(--titulo);
     a,
@@ -275,7 +282,7 @@ body {
     }
 
     a:hover {
-      color: var(--cor-principal);
+      color: var(--cor-secundaria);
     }
   }
 
@@ -932,19 +939,15 @@ hr {
     margin-bottom: 24px;
   }
 
-  .comprar {
-    display: flex;
-    justify-content: center;
-    gap: 0;
+  #produto .comprar {
+    display: block;
     margin: 0;
-    padding: 0 24px;
+    padding: 0;
   }
 
-  .comprar .botao_comprar {
+  #produto .comprar .botao_comprar {
     width: 100%;
     max-width: 520px;
-    min-height: 64px;
-    height: auto;
     margin: 0;
     font-size: clamp(20px, 3vw, var(--titulo));
   }
@@ -1157,7 +1160,7 @@ hr {
   }
 
   #produto > ul:first-of-type img {
-    max-width: min(100%, 420px);
+    max-width: min(100%, 300px);
   }
 
   #produto .nome_produto {
@@ -1168,15 +1171,15 @@ hr {
     margin-bottom: 20px;
   }
 
-  .comprar {
+  #produto .comprar {
     padding: 0;
   }
 
-  .comprar > li {
+  #produto .comprar > li {
     width: 100%;
   }
 
-  .comprar .botao_comprar {
+  #produto .comprar .botao_comprar {
     max-width: none;
   }
 
@@ -1273,7 +1276,7 @@ hr {
 
 .preco_produto {
   font-size: var(--titulo);
-  margin-top: 8px;
+  margin: 8px 0 16px;
 }
 
 @media (min-width: 481px) {

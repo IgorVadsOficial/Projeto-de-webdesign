@@ -80,7 +80,8 @@ body {
   }
 }
 
-.cep button[type="submit"] {
+.cep button[type="submit"],
+.carrinho_de_compra .cep_carrinho button[type="submit"] {
   background-color: var(--cor-secundaria);
   color: var(--cor-semantica1);
   border: none;
@@ -197,7 +198,6 @@ body {
   }
 
   h3 {
-    color: var(--cor-semantica3);
     margin-bottom: 0px;
     color: var(--cor-principal);
   }
@@ -224,7 +224,6 @@ body {
     margin-left: 650px;
     border-radius: 10px;
     font-size: var(--titulo);
-    border-radius: 10px;
     a,
     a:visited {
       color: var(--cor-semantica1);
@@ -302,7 +301,6 @@ body {
   ul {
     list-style: none;
     margin: 0px;
-    margin-left: -30px;
   }
 
   color: var(--cor-semantica1);
@@ -384,14 +382,6 @@ body {
 
     select {
       padding: 8px 10px;
-      font-family: var(--font-principal);
-      font-size: var(--texto1);
-      font-weight: bold;
-      color: var(--cor-semantica1);
-      background: var(--cor-semantica2);
-      border: 1px solid var(--cor-semantica1);
-      border-radius: 8px;
-      cursor: pointer;
     }
 
     .produto_precos {
@@ -402,28 +392,12 @@ body {
       }
     }
 
-    .preco_pix {
-      font-size: var(--texto1);
-      font-weight: 800px;
-      color: var(--cor-semantica1);
-    }
-
     .preco_cartao {
       font-size: var(--corpo);
       font-weight: 500px;
       color: var(--cor-semantica3);
     }
   }
-}
-
-.carrinho_de_compra .cep_carrinho button[type="submit"] {
-  background-color: var(--cor-secundaria);
-  color: var(--cor-semantica1);
-  border: none;
-  border-radius: 4px;
-  padding: 2px 3px;
-  cursor: pointer;
-  font-weight: bold;
 }
 
 .carrinho_de_compra {
@@ -459,8 +433,6 @@ body {
   }
 
   .produto_carrinho {
-    margin-top: 20px;
-
     .produto_item {
       padding: 0;
       margin: 0;
@@ -468,21 +440,16 @@ body {
   }
 
   .produto_no_carrinho {
-    padding: 20px;
     margin-left: 10px;
     margin-right: 10px;
     margin-bottom: 200px;
-    border: 1px solid var(--cor-semantica1);
-    border-radius: 10px;
 
     .produto_imagem {
       width: 150px;
       text-align: center;
 
       h1 {
-        margin: 0px;
         font-size: var(--texto1);
-        color: var(--cor-principal);
       }
 
       img {
@@ -497,15 +464,8 @@ body {
       margin-left: 0px;
     }
 
-    .produto_nome {
-      margin: 0px;
-      font-size: var(--texto1);
-      color: var(--cor-semantica1);
-    }
-
     .produto_quantidade {
-      margin-left: -260px;
-      margin-right: 10px;
+      margin: 0;
     }
 
     .produto_descricao {
@@ -534,17 +494,18 @@ body {
     cursor: pointer;
   }
 
-  .preco_pix {
-    font-size: var(--texto1);
-    font-weight: 800px;
-    color: var(--cor-semantica1);
-  }
-
   .preco_cartao {
     font-size: var(--texto1);
     font-weight: 500px;
     color: var(--cor-semantica3);
   }
+}
+
+.carrinho_de_compra .produto_no_carrinho .preco_pix,
+.carrinho_de_compra .preco_pix {
+  font-size: var(--texto1);
+  font-weight: 800px;
+  color: var(--cor-semantica1);
 }
 
 .resumo_card {
@@ -1073,7 +1034,6 @@ hr {
     gap: 16px;
     min-width: 0;
     margin: 0;
-    margin-bottom: 0;
     padding: 16px;
   }
 
@@ -1089,7 +1049,6 @@ hr {
   }
 
   .carrinho_de_compra .produto_info {
-    display: flex;
     flex: 1;
     flex-direction: column;
     min-width: 0;
@@ -1099,10 +1058,6 @@ hr {
     width: auto;
     max-width: 100%;
     margin: 0 0 16px;
-  }
-
-  .carrinho_de_compra .produto_no_carrinho .produto_quantidade {
-    margin: 0;
   }
 
   .carrinho_de_compra .produto_no_carrinho .produto_rodape {
@@ -1176,25 +1131,6 @@ hr {
   .cep input {
     flex: 1 1 120px;
     min-width: 0;
-  }
-
-  .login img {
-    position: static;
-    width: 32px;
-    height: 32px;
-    margin: 0 4px 0 0;
-    vertical-align: middle;
-  }
-
-  .login {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 4px;
-  }
-
-  .login br {
-    display: none;
   }
 
   .generos ul {
@@ -1363,7 +1299,6 @@ hr {
   }
 
   .carrinho_de_compra .produto_no_carrinho .produto_info {
-    display: flex;
     flex-direction: column;
     min-width: 0;
     margin: 0;
@@ -1383,10 +1318,6 @@ hr {
     justify-content: space-between;
     gap: 12px;
     width: 100%;
-    margin: 0;
-  }
-
-  .carrinho_de_compra .produto_no_carrinho .produto_quantidade {
     margin: 0;
   }
 

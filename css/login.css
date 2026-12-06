@@ -71,14 +71,17 @@
   margin: 15px 0;
 }
 
-.pagina-login label {
+.pagina-login label,
+.pagina-login .rotulo {
   display: inline-block;
   margin-top: 10px;
   margin-bottom: 8px;
   font-weight: bold;
 }
 
-.pagina-login input:not([type="checkbox"]) {
+.pagina-login input:not([type="checkbox"]),
+.pagina-login select,
+.pagina-login textarea {
   width: 300px;
   border: 1px solid var(--cor-semantica3);
   border-radius: 7px;
@@ -91,16 +94,11 @@
     background-color 0.2s ease;
 }
 
-.pagina-login input[type="checkbox"] {
-  width: auto;
-  padding: 0;
-}
-
-.pagina-login .enviar {
+.pagina-login .enviar,
+.pagina-login .resetar {
   margin-top: 20px;
   padding: 10px 25px;
   color: var(--cor-semantica1);
-  background-color: var(--cor-principal);
   border: none;
   border-radius: 10px;
   font-family: var(--font-principal);
@@ -111,6 +109,10 @@
     background-color 0.2s ease,
     color 0.2s ease,
     transform 0.2s ease;
+}
+
+.pagina-login .enviar {
+  background-color: var(--cor-principal);
 }
 
 .pagina-login .enviar:hover {
@@ -119,36 +121,13 @@
 }
 
 .pagina-login .resetar {
-  margin-top: 20px;
-  padding: 10px 25px;
-  color: var(--cor-semantica1);
   background-color: var(--cor-secundaria);
-  border: none;
-  border-radius: 10px;
-  font-family: var(--font-principal);
-  font-size: var(--texto1);
-  font-weight: bold;
-  cursor: pointer;
-  transition:
-    background-color 0.2s ease,
-    color 0.2s ease,
-    transform 0.2s ease;
 }
 
 .pagina-login select,
 .pagina-login textarea {
   box-sizing: content-box;
-  width: 300px;
-  border: 1px solid var(--cor-semantica3);
-  border-radius: 7px;
-  padding: 10px;
   background-color: var(--cor-semantica2);
-  font-family: inherit;
-  font-size: var(--corpo);
-  transition:
-    border-color 0.2s ease,
-    box-shadow 0.2s ease,
-    background-color 0.2s ease;
 }
 
 .pagina-login input:focus-visible,
@@ -171,16 +150,10 @@
   resize: vertical;
 }
 
+.pagina-login input[type="checkbox"],
 .pagina-login input[type="radio"] {
   width: auto;
   padding: 0;
-}
-
-.pagina-login .rotulo {
-  display: inline-block;
-  margin-top: 10px;
-  margin-bottom: 8px;
-  font-weight: bold;
 }
 
 .pagina-login .opcao {

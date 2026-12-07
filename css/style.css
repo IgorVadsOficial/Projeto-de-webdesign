@@ -223,15 +223,15 @@ body > main {
 #produto .comprar {
   display: block;
   list-style: none;
-  margin: 0;
-  padding: 0;
-  gap: 0;
+  margin: 0px;
+  padding: 0px;
+  gap: 0px;
   width: 100%;
   font-family: var(--font-principal);
 
   > li {
-    margin: 0;
-    padding: 0;
+    margin: 0px;
+    padding: 0px;
   }
 
   .botao_comprar {
@@ -242,7 +242,7 @@ body > main {
     height: auto;
     background-color: var(--cor-secundaria);
     color: var(--cor-semantica1);
-    margin: 0;
+    margin: 0px;
     border-radius: 10px;
     font-size: var(--titulo);
     a,
@@ -267,7 +267,7 @@ body > main {
     font-size: var(--subtitulo);
     font-weight: 800;
     color: var(--cor-secundaria);
-    margin: 0 0 15px;
+    margin: 0px 0px 15px;
 
     a {
       color: var(--cor-secundaria);
@@ -281,8 +281,8 @@ body > main {
 
   .rodape-links {
     list-style: none;
-    margin: 0 0 20px;
-    padding: 0;
+    margin: 0px 0px 20px;
+    padding: 0px;
     display: flex;
     justify-content: center;
     gap: 40px;
@@ -642,39 +642,10 @@ hr {
   outline-offset: 3px;
 }
 
-.menu-dropdown-inicializado .generos {
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  visibility: hidden;
-  transition:
-    max-height 350ms ease,
-    opacity 250ms ease,
-    visibility 0s linear 350ms;
-}
-
-.menu-dropdown-inicializado.menu-aberto .generos {
-  max-height: 300px;
-  opacity: 1;
-  visibility: visible;
-  transition-delay: 0s;
-}
-
-.menu-dropdown-inicializado .generos ul {
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 24px;
-  padding: 8px 16px;
-}
-
-.menu-dropdown-inicializado .generos li {
-  margin-left: 0;
-}
-
 .mensagem-campo,
 .mensagem-formulario {
   display: block;
-  margin: 8px 0;
+  margin: 8px 0px;
   font-size: var(--corpo);
 }
 
@@ -703,7 +674,6 @@ hr {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .menu-dropdown-inicializado .generos,
   .animacao-feedback {
     animation: none;
     transition: none;

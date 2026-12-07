@@ -1,4 +1,4 @@
-# ShopTech
+# Projeto Final de WebDesign - ShopTech
 
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)

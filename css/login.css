@@ -1,11 +1,12 @@
 @import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
 
 :root {
-  --cor-principal: #0b6e99; /* Azul mais escuro (5,6:1 com branco) */
-  --cor-secundaria: #f2c45a; /* Mantido para uso com texto escuro (11,8:1 com #131313) */
-  --cor-semantica1: #131313; /* Preto suave (18,5:1 com branco) */
-  --cor-semantica2: #fefefe; /* Branco suave */
-  --cor-semantica3: #4a4a4a; /* Cinza escuro (8,8:1 com branco) */
+  --cor-principal: #0b6e99;
+  --cor-secundaria: #f2c45a;
+  --cor-semantica1: #131313;
+  --cor-semantica2: #fefefe;
+  --cor-semantica3: #4a4a4a;
+  --cor-semantica4: #1c9fc7;
 
   --font-principal: "Nunito", sans-serif;
   --titulo: 32px;
@@ -56,7 +57,7 @@
 }
 
 .pagina-login fieldset > div {
-  background-color: var(--cor-principal);
+  background-color: var(--cor-semantica4);
   border-radius: 55px;
   margin: 15px 0;
   padding: 3px;
@@ -97,6 +98,8 @@
 .pagina-login .enviar,
 .pagina-login .resetar {
   margin-top: 20px;
+  margin-right: 15px;
+  margin-left: 15px;
   padding: 10px 25px;
   color: var(--cor-semantica1);
   border: none;
@@ -122,6 +125,12 @@
 
 .pagina-login .resetar {
   background-color: var(--cor-secundaria);
+}
+
+.pagina-login .resetar:hover {
+  background-color: var(--cor-secundaria);
+  color: var(--cor-semantica2);
+  transform: translateY(-2px);
 }
 
 .pagina-login select,

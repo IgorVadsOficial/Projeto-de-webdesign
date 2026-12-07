@@ -1,12 +1,12 @@
 @import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
 
 :root {
-  --cor-principal: #0b6e99; 
-  --cor-secundaria: #f2c45a; 
+  --cor-principal: #0b6e99;
+  --cor-secundaria: #f2c45a;
   --cor-semantica1: #131313;
   --cor-semantica2: #fefefe;
   --cor-semantica3: #4a4a4a;
-  --cor-semantica4: #1c9fc7; 
+  --cor-semantica4: #1c9fc7;
   --cor-erro: #a00000;
   --cor-sucesso: #145c2e;
 
@@ -493,7 +493,11 @@ body > main {
 .catalogo {
   padding: 25px;
   color: var(--cor-semantica1);
-  background: linear-gradient(to right, var(--cor-principal), var(--cor-secundaria));
+  background: linear-gradient(
+    to right,
+    var(--cor-principal),
+    var(--cor-secundaria)
+  );
 }
 
 .catalogo h1 {
@@ -524,7 +528,9 @@ body > main {
   font-size: var(--corpo);
 }
 
-.introducao {color: var(--cor-semantica2);}
+.introducao {
+  color: var(--cor-semantica2);
+}
 
 .vitrine {
   display: grid;
@@ -1105,7 +1111,6 @@ hr {
 
   .produto-card {
     padding: 12px;
-
   }
 
   #produto {
@@ -1225,4 +1230,3 @@ hr {
   color: var(--cor-secundaria);
   text-decoration: underline;
 }
-

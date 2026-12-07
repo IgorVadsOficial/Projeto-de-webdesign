@@ -6,7 +6,7 @@
   --cor-semantica1: #131313;
   --cor-semantica2: #fefefe;
   --cor-semantica3: #4a4a4a;
-  --cor-semantica4: #1d6eb5; 
+  --cor-semantica4: #1c9fc7; 
   --cor-erro: #a00000;
   --cor-sucesso: #145c2e;
 
@@ -507,6 +507,8 @@ body > main {
 
 .catalogo-cabecalho h1 {
   color: var(--cor-semantica4);
+  -webkit-text-stroke: 0.45px var(--cor-semantica1);
+  text-shadow: 2px 3px var(--cor-semantica1);
 }
 
 .catalogo-categoria .catalogo-cabecalho {

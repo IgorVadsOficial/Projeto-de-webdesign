@@ -235,6 +235,9 @@ body > main {
   }
 
   .botao_comprar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     box-sizing: border-box;
     width: 100%;
     max-width: 520px;
@@ -243,17 +246,19 @@ body > main {
     background-color: var(--cor-secundaria);
     color: var(--cor-semantica1);
     margin: 0px;
+    border: solid 1px var(--cor-semantica1);
     border-radius: 10px;
     font-size: var(--titulo);
-    a,
-    a:visited {
-      color: var(--cor-semantica1);
-      text-decoration: none;
-    }
+    text-align: center;
+    text-decoration: none;
+  }
 
-    a:hover {
-      color: var(--cor-semantica2);
-    }
+  .botao_comprar:visited {
+    color: var(--cor-semantica1);
+  }
+
+  .botao_comprar:hover {
+    color: var(--cor-semantica2);
   }
 }
 

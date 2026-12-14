@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+:root {
+  --cor-principal: #0b6e99;
+  --cor-secundaria: #f2c45a;
+  --cor-semantica1: #131313;
+  --cor-semantica2: #fefefe;
+  --cor-semantica3: #4a4a4a;
+  --cor-semantica4: #1c9fc7;
+  --cor-erro: #a00000;
+  --cor-sucesso: #145c2e;
+
+  --font-principal: "Nunito", sans-serif;
+  --titulo: 32px;
+  --subtitulo: 20px;
+  --corpo: 14px;
+  --alternativo: 18px;
+}

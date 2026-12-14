@@ -1,21 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
-
-:root {
-  --cor-principal: #0b6e99;
-  --cor-secundaria: #f2c45a;
-  --cor-semantica1: #131313;
-  --cor-semantica2: #fefefe;
-  --cor-semantica3: #4a4a4a;
-  --cor-semantica4: #1c9fc7;
-  --cor-erro: #a00000;
-  --cor-sucesso: #145c2e;
-
-  --font-principal: "Nunito", sans-serif;
-  --titulo: 32px;
-  --subtitulo: 20px;
-  --corpo: 14px;
-  --alternativo: 18px;
-}
+@import url("variables.css");
 
 /* O 100vh significa 100% da altura da tela */
 body {
@@ -599,11 +582,6 @@ body > main {
   object-fit: contain;
 }
 
-.produto-imagem p {
-  padding-top: 60px;
-  font-size: var(--subtitulo);
-}
-
 .especificacoes {
   padding-left: 24px;
 }
@@ -1006,7 +984,7 @@ hr {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 760px) {
   .menu_sanduiche {
     display: block;
   }
@@ -1018,9 +996,7 @@ hr {
   .generos.aberto {
     display: block;
   }
-}
 
-@media (max-width: 760px) {
   .navegacao {
     gap: 12px 20px;
     padding: 8px 12px;
@@ -1212,70 +1188,4 @@ hr {
 .preco_produto {
   font-size: var(--titulo);
   margin: 8px 0 16px;
-}
-
-@media (min-width: 481px) {
-  .carrinho_de_compra .produto_no_carrinho {
-    box-sizing: border-box;
-    display: grid;
-    grid-template-columns: 150px minmax(0, 1fr);
-    gap: 24px;
-    align-items: start;
-  }
-
-  .carrinho_de_compra .produto_no_carrinho .produto_imagem {
-    width: 150px;
-    min-width: 0;
-  }
-
-  .carrinho_de_compra .produto_no_carrinho .produto_imagem img {
-    width: auto;
-    max-width: 150px;
-    max-height: 100px;
-    margin: 0 auto;
-    object-fit: contain;
-  }
-
-  .carrinho_de_compra .produto_no_carrinho .produto_info {
-    flex-direction: column;
-    min-width: 0;
-    margin: 0;
-  }
-
-  .carrinho_de_compra .produto_no_carrinho .produto_descricao {
-    box-sizing: border-box;
-    width: 100%;
-    max-width: 100%;
-    margin: 8px 0 16px;
-  }
-
-  .carrinho_de_compra .produto_no_carrinho .produto_rodape {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    width: 100%;
-    margin: 0;
-  }
-
-  .carrinho_de_compra .produto_no_carrinho .produto_precos {
-    min-width: 0;
-    margin: 0;
-    text-align: right;
-  }
-}
-
-.link-form {
-  color: var(--cor-semantica3);
-  text-decoration: none;
-}
-
-.link-form:visited {
-  color: var(--cor-semantica1);
-}
-
-.link-form:hover {
-  color: var(--cor-secundaria);
-  text-decoration: underline;
 }
